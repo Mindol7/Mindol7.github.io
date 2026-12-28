@@ -73,8 +73,12 @@ Before joining Korea University, I studied Mobile Systems Engineering at [Dankoo
     <span>Apr. 2026 – Present · Funded by the Korea Institute of Police Technology (KIPoT)</span>
   </li>
   <li>
+    <strong>Development of Cyber Target Penetration and Remote Neutralization Technologies</strong>
+    <span>Apr. 2026 – Dec. 2026 · Funded by the Korea Research Institute for Defense Technology Planning and Advancement (KRIT)</span>
+  </li>
+  <li>
     <strong>Comprehensive Research to Advance an Industry–Academia–Research–Government Collaboration Ecosystem in Digital Forensics</strong>
-    <span>Apr. 2026 – Present · Funded by the Supreme Prosecutors' Office</span>
+    <span>Apr. 2026 – Dec. 2026 · Funded by the Supreme Prosecutors' Office</span>
   </li>
   <li>
     <strong>Phase 4 BK21 Government-Funded Information Security Education and Research Group</strong>

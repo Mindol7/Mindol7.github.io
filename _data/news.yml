@@ -1,6 +1,16 @@
+- date: Dec. 2026
+  datetime: 2026-12
+  text: "I received the Best Project Paper award in the Secure AI Systems course at Korea University."
+  link: /honors/
+
+- date: Dec. 2026
+  datetime: 2026-12
+  text: "Our paper on identifying the device-control subject from AI smart-home app artifacts was accepted to the KDFS Winter Conference 2026."
+  link: /publications/#domestic-conference-publications
+
 - date: Sep. 2026
   datetime: 2026-09
-  text: "I received an BK 21+ Scholarship from Ministry of Education of Korea."
+  text: "I received a BK 21+ Scholarship from Ministry of Education of Korea."
   link: /honors/#scholarships
 
 - date: Sep. 2026
@@ -25,12 +35,12 @@
 
 - date: Apr. 2026
   datetime: 2026-04
-  text: "I began participating in research projects on on-device AI forensics, Confidential and the digital-forensics collaboration ecosystem."
+  text: "I began participating in research projects on on-device AI forensics, cyber target penetration and remote neutralization, and the digital-forensics collaboration ecosystem."
   link: /aboutme/#selected-research-projects
 
 - date: Mar. 2026
   datetime: 2026-03
-  text: "I received an BK 21+ Scholarship from Ministry of Education of Korea."
+  text: "I received a BK 21+ Scholarship from Ministry of Education of Korea."
   link: /honors/#scholarships
 
 - date: Mar. 2026

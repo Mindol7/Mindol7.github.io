@@ -48,6 +48,17 @@ domestic_journals:
     doi: https://doi.org/10.23019/kingpc.20.4.202408.003
 
 domestic_conferences:
+  - title: "AI 스마트홈 앱 아티팩트 기반 기기 제어 주체 식별 방안 연구"
+    authors:
+      - name: Juyoung Han
+      - name: Minhyuk Cho
+        self: true
+      - name: Sueun Jung
+      - name: Jungheum Park
+    venue: "Korean Digital Forensics Society (KDFS) Winter Conference, Seoul, Korea"
+    venue_short: "한국디지털포렌식학회 동계학술대회"
+    year: 2026
+
   - title: "LLM 추론 엔진의 취약점 탐지 및 사고 대응을 위한 소스 레벨 로깅 방안 연구"
     authors:
       - name: Minhyuk Cho

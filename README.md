@@ -38,8 +38,7 @@ the repository root. No custom domain is configured.
 
 The homepage publishes the email address, phone number, and lab location
 provided for public contact. The downloadable CV includes reference contact
-details and omits confidential project information. The source CV is kept
-outside this repository.
+details. The source CV is kept outside this repository.
 
 ## License and attribution
 
